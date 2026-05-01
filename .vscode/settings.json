@@ -1,0 +1,6 @@
+{
+    "powerquery.client.additionalSymbolsDirectories": [
+        "/Users/sanjaykumar/Desktop/traffic/.vscode/excel-pq-symbols",
+        "/Users/sanjaykumar/Desktop/traffic_violation_detector/.vscode/excel-pq-symbols"
+    ]
+}

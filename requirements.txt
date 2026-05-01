@@ -1,0 +1,8 @@
+torch 
+transformers
+pillow
+opencv-python
+numpy
+moviepy
+streamlit
+accelerate
